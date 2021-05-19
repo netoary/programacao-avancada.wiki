@@ -18,3 +18,6 @@ E = Esforço
 $ = Negócio
 
 <3 = UX
+
+
+[Sequenciador](https://github.com/netoary/programacao-avancada/wiki/Sequenciador)
