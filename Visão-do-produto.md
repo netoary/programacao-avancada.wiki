@@ -1,1 +1,3 @@
 Para advogados, estagiários e demais operadores do Direito, cuja carteira de processos para acompanhamento seja muito grande, o PP é um app responsivo que automatiza as consultas da movimentação (ou “do andamento”) dos processos. Diferentemente do acompanhamento manual por meio de planilhas no excel e consulta aos sites, o nosso produto apresenta automaticamente os dados em diferentes visualizações focadas para o dia a dia do mundo jurídico, sobretudo para as equipes de contencioso. 
+
+[O que o produto é, não é, faz e não faz](https://github.com/netoary/programacao-avancada/wiki/O-que-o-produto-%C3%A9,-n%C3%A3o-%C3%A9,-faz-e-n%C3%A3o-faz)
