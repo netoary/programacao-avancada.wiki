@@ -16,3 +16,5 @@
 * Mais tempo para tomar cervejinha;
 * Mais agilidade nas respostas para seu chefe;
 
+
+[Brainstorming de funcionalidades](https://github.com/netoary/programacao-avancada/wiki/Brainstorming-de-funcionalidades)
