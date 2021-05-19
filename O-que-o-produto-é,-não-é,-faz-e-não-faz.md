@@ -11,3 +11,5 @@
 | É |  Não é  |
 | ------------------- | ------------------- |
 | Web app responsivo. |  Aplicativo mobile |
+
+[Personas](https://github.com/netoary/programacao-avancada/wiki/Personas)
