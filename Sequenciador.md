@@ -17,3 +17,5 @@
 #### 4:
 1. Notificação de eventos dos processos;
 1. Histórico de estados (movimentação) dos processos;
+
+[Definição do MVP](https://github.com/netoary/programacao-avancada/wiki/Defini%C3%A7%C3%A3o-do-MVP)
