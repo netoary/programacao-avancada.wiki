@@ -10,3 +10,5 @@
 1. Histórico de estados dos processos;
 1. Acesso a documentos associados a eventos dos processos;
 1. Busca por processos cadastrados;
+
+[Revisão técnica, de negócio e de UX](https://github.com/netoary/programacao-avancada/wiki/Revis%C3%A3o-t%C3%A9cnica,-de-neg%C3%B3cio-e-de-UX)
